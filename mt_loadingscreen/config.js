@@ -1,6 +1,6 @@
 // Server info
 const Config = {
-    serverIP: '127.0.0.1',
+    serverIP: '0.0.0.0',
     serverPort: '30120',
-    maxPlayers: 64
+    maxPlayers: 48
 };
